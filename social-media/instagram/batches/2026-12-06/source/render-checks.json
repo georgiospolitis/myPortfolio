@@ -1,0 +1,428 @@
+[
+  {
+    "file": "post-10.html",
+    "type": "posts",
+    "width": 1080,
+    "height": 1350,
+    "overflow": false,
+    "texts": [
+      {
+        "text": "GP Web Solutions",
+        "x": 82,
+        "y": 76,
+        "right": 422.65625,
+        "bottom": 124.59375,
+        "rects": [
+          {
+            "x": 181,
+            "y": 84.296875,
+            "right": 422.65625,
+            "bottom": 115.296875
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "28px",
+        "color": "rgb(23, 20, 18)"
+      },
+      {
+        "text": "Τι επηρεάζει το κόστος μιας ιστοσελίδας;",
+        "x": 82,
+        "y": 240,
+        "right": 998,
+        "bottom": 414.65625,
+        "rects": [
+          {
+            "x": 183.890625,
+            "y": 238,
+            "right": 998,
+            "bottom": 329
+          },
+          {
+            "x": 372.390625,
+            "y": 325.328125,
+            "right": 998,
+            "bottom": 416.328125
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "82px",
+        "color": "rgb(23, 20, 18)"
+      },
+      {
+        "text": "Σελίδες, περιεχόμενο και λειτουργίες.",
+        "x": 82,
+        "y": 442.65625,
+        "right": 998,
+        "bottom": 498.53125,
+        "rects": [
+          {
+            "x": 315.578125,
+            "y": 445.65625,
+            "right": 998,
+            "bottom": 494.65625
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "44px",
+        "color": "rgb(23, 20, 18)"
+      }
+    ],
+    "safe": true
+  },
+  {
+    "file": "post-11.html",
+    "type": "posts",
+    "width": 1080,
+    "height": 1350,
+    "overflow": false,
+    "texts": [
+      {
+        "text": "GP Web Solutions",
+        "x": 82,
+        "y": 76,
+        "right": 422.65625,
+        "bottom": 124.59375,
+        "rects": [
+          {
+            "x": 181,
+            "y": 84.296875,
+            "right": 422.65625,
+            "bottom": 115.296875
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "28px",
+        "color": "rgb(23, 20, 18)"
+      },
+      {
+        "text": "Πού βλέπει ο πελάτης τα μεταφορικά;",
+        "x": 82,
+        "y": 240,
+        "right": 998,
+        "bottom": 414.65625,
+        "rects": [
+          {
+            "x": 82,
+            "y": 238,
+            "right": 870.125,
+            "bottom": 329
+          },
+          {
+            "x": 82,
+            "y": 325.328125,
+            "right": 616.9375,
+            "bottom": 416.328125
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "82px",
+        "color": "rgb(23, 20, 18)"
+      },
+      {
+        "text": "Δείξτε το κόστος πριν από την πληρωμή.",
+        "x": 82,
+        "y": 442.65625,
+        "right": 998,
+        "bottom": 498.53125,
+        "rects": [
+          {
+            "x": 82,
+            "y": 445.65625,
+            "right": 840.34375,
+            "bottom": 494.65625
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "44px",
+        "color": "rgb(23, 20, 18)"
+      }
+    ],
+    "safe": true
+  },
+  {
+    "file": "post-12.html",
+    "type": "posts",
+    "width": 1080,
+    "height": 1350,
+    "overflow": false,
+    "texts": [
+      {
+        "text": "GP Web Solutions",
+        "x": 82,
+        "y": 76,
+        "right": 422.65625,
+        "bottom": 124.59375,
+        "rects": [
+          {
+            "x": 181,
+            "y": 84.296875,
+            "right": 422.65625,
+            "bottom": 115.296875
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "28px",
+        "color": "rgb(247, 244, 238)"
+      },
+      {
+        "text": "Φτάνουν τα μηνύματα από τη φόρμα σας;",
+        "x": 82,
+        "y": 240,
+        "right": 998,
+        "bottom": 414.65625,
+        "rects": [
+          {
+            "x": 82,
+            "y": 238,
+            "right": 865.25,
+            "bottom": 329
+          },
+          {
+            "x": 82,
+            "y": 325.328125,
+            "right": 776.875,
+            "bottom": 416.328125
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "82px",
+        "color": "rgb(247, 244, 238)"
+      },
+      {
+        "text": "Κάντε μία δοκιμή από το κινητό.",
+        "x": 82,
+        "y": 442.65625,
+        "right": 998,
+        "bottom": 498.53125,
+        "rects": [
+          {
+            "x": 82,
+            "y": 445.65625,
+            "right": 671.3125,
+            "bottom": 494.65625
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "44px",
+        "color": "rgb(247, 244, 238)"
+      }
+    ],
+    "safe": true
+  },
+  {
+    "file": "story-07.html",
+    "type": "stories",
+    "width": 1080,
+    "height": 1920,
+    "overflow": false,
+    "texts": [
+      {
+        "text": "GP Web Solutions",
+        "x": 82,
+        "y": 264,
+        "right": 422.65625,
+        "bottom": 312.59375,
+        "rects": [
+          {
+            "x": 181,
+            "y": 272.296875,
+            "right": 422.65625,
+            "bottom": 303.296875
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "28px",
+        "color": "rgb(247, 244, 238)"
+      },
+      {
+        "text": "Μπαίνει στην ιστοσελίδα σας. Τι θέλετε να κάνει;",
+        "x": 82,
+        "y": 760,
+        "right": 998,
+        "bottom": 934.65625,
+        "rects": [
+          {
+            "x": 82,
+            "y": 758,
+            "right": 970.96875,
+            "bottom": 849
+          },
+          {
+            "x": 82,
+            "y": 845.328125,
+            "right": 897.21875,
+            "bottom": 936.328125
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "82px",
+        "color": "rgb(247, 244, 238)"
+      },
+      {
+        "text": "Ξεκινήστε από την πιο σημαντική ενέργεια.",
+        "x": 82,
+        "y": 962.65625,
+        "right": 998,
+        "bottom": 1018.53125,
+        "rects": [
+          {
+            "x": 82,
+            "y": 965.65625,
+            "right": 876.125,
+            "bottom": 1014.65625
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "44px",
+        "color": "rgb(247, 244, 238)"
+      }
+    ],
+    "safe": true
+  },
+  {
+    "file": "story-08.html",
+    "type": "stories",
+    "width": 1080,
+    "height": 1920,
+    "overflow": false,
+    "texts": [
+      {
+        "text": "GP Web Solutions",
+        "x": 82,
+        "y": 264,
+        "right": 422.65625,
+        "bottom": 312.59375,
+        "rects": [
+          {
+            "x": 181,
+            "y": 272.296875,
+            "right": 422.65625,
+            "bottom": 303.296875
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "28px",
+        "color": "rgb(23, 20, 18)"
+      },
+      {
+        "text": "Πότε φαίνονται τα μεταφορικά στο e-shop σας;",
+        "x": 82,
+        "y": 470,
+        "right": 998,
+        "bottom": 731.984375,
+        "rects": [
+          {
+            "x": 82,
+            "y": 468,
+            "right": 618.609375,
+            "bottom": 559
+          },
+          {
+            "x": 82,
+            "y": 555.328125,
+            "right": 593.15625,
+            "bottom": 646.328125
+          },
+          {
+            "x": 82,
+            "y": 642.65625,
+            "right": 660.40625,
+            "bottom": 733.65625
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "82px",
+        "color": "rgb(23, 20, 18)"
+      },
+      {
+        "text": "Βάλτε ένα προϊόν στο καλάθι και ελέγξτε.",
+        "x": 82,
+        "y": 759.984375,
+        "right": 998,
+        "bottom": 815.859375,
+        "rects": [
+          {
+            "x": 82,
+            "y": 762.984375,
+            "right": 838.703125,
+            "bottom": 811.984375
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "44px",
+        "color": "rgb(23, 20, 18)"
+      }
+    ],
+    "safe": true
+  },
+  {
+    "file": "story-09.html",
+    "type": "stories",
+    "width": 1080,
+    "height": 1920,
+    "overflow": false,
+    "texts": [
+      {
+        "text": "GP Web Solutions",
+        "x": 82,
+        "y": 264,
+        "right": 422.65625,
+        "bottom": 312.59375,
+        "rects": [
+          {
+            "x": 181,
+            "y": 272.296875,
+            "right": 422.65625,
+            "bottom": 303.296875
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "28px",
+        "color": "rgb(247, 244, 238)"
+      },
+      {
+        "text": "Στείλτε ένα μήνυμα από τη δική σας φόρμα.",
+        "x": 82,
+        "y": 470,
+        "right": 998,
+        "bottom": 644.65625,
+        "rects": [
+          {
+            "x": 82,
+            "y": 468,
+            "right": 930.453125,
+            "bottom": 559
+          },
+          {
+            "x": 82,
+            "y": 555.328125,
+            "right": 773.875,
+            "bottom": 646.328125
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "82px",
+        "color": "rgb(247, 244, 238)"
+      },
+      {
+        "text": "Δείτε αν έφτασε στο σωστό email.",
+        "x": 82,
+        "y": 672.65625,
+        "right": 998,
+        "bottom": 728.53125,
+        "rects": [
+          {
+            "x": 82,
+            "y": 675.65625,
+            "right": 708.125,
+            "bottom": 724.65625
+          }
+        ],
+        "font": "Arial, sans-serif",
+        "size": "44px",
+        "color": "rgb(247, 244, 238)"
+      }
+    ],
+    "safe": true
+  }
+]
